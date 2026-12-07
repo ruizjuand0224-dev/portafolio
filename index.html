@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Juan Ruiz | Desarrollador Web</title>
+  <title>Juan Ruiz | Desarrollador Web y Móvil</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -16,33 +16,36 @@
     </div>
   </header>
 
+  <!-- MENÚ -->
   <section id="menu" class="pantalla activa">
     <div class="menu-centro">
       <p class="menu-hola">Hola, soy 👋</p>
       <h1 class="menu-titulo">Juan Ruiz</h1>
       <img src="https://raw.githubusercontent.com/ruizjuand0224-dev/portafolio/main/mi-foto.jpeg" class="foto-perfil" alt="Juan Ruiz">
-      <h2 class="menu-sub">Desarrollador Web <span>en formación</span></h2>
-      <p class="menu-desc">Soy de Girardot, Colombia. Elige una opción para empezar.</p>
+      <h2 class="menu-sub">Desarrollador Web y Móvil <span>en formación</span></h2>
+      <p class="menu-desc">Egresado de Grado 11 • Técnico en Programación de Aplicaciones para Dispositivos Móviles • Estudiante de Inglés en el Colombo • Girardot, Colombia</p>
       <div class="menu-botones">
         <button class="btn-juego" onclick="mostrarPantalla('proyectos')">🎮 Mis Proyectos</button>
         <button class="btn-juego" onclick="mostrarPantalla('habilidades')">⚡ Habilidades</button>
+        <button class="btn-juego" onclick="mostrarPantalla('formacion')">🎓 Mi Formación</button>
         <button class="btn-juego" onclick="mostrarPantalla('sobre-mi')">👤 Sobre mí</button>
       </div>
-      <p class="badge">🟢 Disponible para proyectos</p>
+      <p class="badge">🟢 Disponible para proyectos y prácticas</p>
     </div>
   </section>
 
+  <!-- PROYECTOS -->
   <section id="proyectos" class="pantalla">
     <button class="btn-volver" onclick="mostrarPantalla('menu')">⬅ Volver al menú</button>
     <h2>Mis Proyectos</h2>
-    <p class="sub">Estos son mis 3 proyectos reales. Dale click a Ver Demo para probarlos.</p>
+    <p class="sub">Proyectos reales que he creado en mi formación como desarrollador web y móvil.</p>
     <div class="grid-proyectos">
       <article class="card">
         <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=800&auto=format&fit=crop" alt="Starter Template">
         <div class="card-info">
           <span class="tag">HTML • CSS • JS</span>
           <h3>🚀 Starter Template Web</h3>
-          <p>Mi plantilla base para crear páginas web.</p>
+          <p>Mi plantilla base para crear páginas web rápido. Estructura limpia, responsive y lista para usar en cualquier proyecto.</p>
           <a href="https://ruizjuand0224-dev.github.io/starter_template_web_github/" target="_blank">Ver Demo ↗</a>
           <a href="https://github.com/ruizjuand0224-dev/starter_template_web_github" target="_blank">Código</a>
         </div>
@@ -52,7 +55,7 @@
         <div class="card-info">
           <span class="tag">HTML • CSS • JS</span>
           <h3>🍽️ Mi Primera Web - Restaurante</h3>
-          <p>Restaurante con menú filtrable, carrito y reservas.</p>
+          <p>Mi primera web funcional completa. Restaurante con menú filtrable, carrito de compras y sistema de reservas.</p>
           <a href="https://ruizjuand0224-dev.github.io/mi_primera_web/" target="_blank">Ver Demo ↗</a>
           <a href="https://github.com/ruizjuand0224-dev/mi_primera_web" target="_blank">Código</a>
         </div>
@@ -62,7 +65,7 @@
         <div class="card-info">
           <span class="tag">HTML • CSS • JS</span>
           <h3>🧮 Calculadora Sencilla</h3>
-          <p>Calculadora con operaciones básicas y teclado.</p>
+          <p>Calculadora con operaciones básicas, diseño limpio, soporte para teclado y responsive para celular.</p>
           <a href="https://ruizjuand0224-dev.github.io/calculadora-sencilla/" target="_blank">Ver Demo ↗</a>
           <a href="https://github.com/ruizjuand0224-dev/calculadora-sencilla" target="_blank">Código</a>
         </div>
@@ -70,31 +73,82 @@
     </div>
   </section>
 
+  <!-- HABILIDADES -->
   <section id="habilidades" class="pantalla">
     <button class="btn-volver" onclick="mostrarPantalla('menu')">⬅ Volver al menú</button>
     <h2>Habilidades</h2>
-    <p class="sub">Lo que estoy aprendiendo y usando en mis proyectos.</p>
+    <p class="sub">Lo que aprendí en mi técnico y lo que sigo practicando todos los días.</p>
     <div class="grid-proyectos">
-      <article class="card"><div class="card-info"><span class="tag">Lenguaje</span><h3>HTML</h3><p>Estructura de páginas web.</p></div></article>
-      <article class="card"><div class="card-info"><span class="tag">Estilos</span><h3>CSS</h3><p>Diseño, colores y responsive.</p></div></article>
-      <article class="card"><div class="card-info"><span class="tag">Lógica</span><h3>JavaScript</h3><p>Interactividad y lógica.</p></div></article>
-      <article class="card"><div class="card-info"><span class="tag">Herramienta</span><h3>GitHub</h3><p>Publicar con GitHub Pages.</p></div></article>
+      <article class="card"><div class="card-info"><span class="tag">Web</span><h3>HTML</h3><p>Estructura semántica, formularios, secciones y accesibilidad básica.</p></div></article>
+      <article class="card"><div class="card-info"><span class="tag">Web</span><h3>CSS</h3><p>Diseño responsive, Flexbox, Grid, modo oscuro y animaciones.</p></div></article>
+      <article class="card"><div class="card-info"><span class="tag">Web</span><h3>JavaScript</h3><p>Lógica, DOM, eventos, carrito, filtros y navegación entre pantallas.</p></div></article>
+      <article class="card"><div class="card-info"><span class="tag">Móvil</span><h3>Apps Móviles</h3><p>Programación de aplicaciones para dispositivos móviles. Diseño pensado para celular primero.</p></div></article>
+      <article class="card"><div class="card-info"><span class="tag">Herramienta</span><h3>Git & GitHub</h3><p>Control de versiones, repositorios y publicación con GitHub Pages.</p></div></article>
+      <article class="card"><div class="card-info"><span class="tag">Idioma</span><h3>Inglés - Colombo</h3><p>Estudio inglés en el Colombo. Puedo leer documentación en inglés y sigo mejorando mi speaking.</p></div></article>
+      <article class="card"><div class="card-info"><span class="tag">Blanda</span><h3>Trabajo en equipo</h3><p>Puntual, responsable, aprendo rápido y me gusta ayudar a mis compañeros.</p></div></article>
+      <article class="card"><div class="card-info"><span class="tag">Blanda</span><h3>Resolución de problemas</h3><p>Busco el error, lo entiendo y lo arreglo. Como cuando arreglamos esta página.</p></div></article>
     </div>
   </section>
 
+  <!-- FORMACIÓN -->
+  <section id="formacion" class="pantalla">
+    <button class="btn-volver" onclick="mostrarPantalla('menu')">⬅ Volver al menú</button>
+    <h2>Mi Formación</h2>
+    <p class="sub">Mi camino hasta ahora.</p>
+    <div class="timeline">
+      <div class="card timeline-card">
+        <div class="card-info">
+          <span class="tag">2025 • Egresado</span>
+          <h3>🎓 Bachiller - Grado 11</h3>
+          <p>Egresado de Grado 11. Culminé mi bachillerato y decidí enfocarme 100% en la programación.</p>
+        </div>
+      </div>
+      <div class="card timeline-card">
+        <div class="card-info">
+          <span class="tag">Técnico • Finalizado</span>
+          <h3>📱 Técnico en Programación de Aplicaciones para Dispositivos Móviles</h3>
+          <p>Formación técnica en desarrollo de apps móviles. Aprendí lógica de programación, diseño de interfaces para celular, bases de datos básicas y publicación de proyectos.</p>
+          <p><strong>¿Qué sé hacer?</strong> Crear apps y webs que se ven bien en celular, que funcionan y que la gente puede usar fácil.</p>
+        </div>
+      </div>
+      <div class="card timeline-card">
+        <div class="card-info">
+          <span class="tag">En curso • Colombo</span>
+          <h3>🇺🇸 Inglés en el Colombo</h3>
+          <p>Estudio inglés en el Colombo para poder leer documentación, ver cursos en inglés y trabajar con clientes internacionales en el futuro.</p>
+          <p><strong>Mi meta:</strong> Llegar a un nivel B2 y poder presentarme y explicar mis proyectos en inglés.</p>
+        </div>
+      </div>
+      <div class="card timeline-card">
+        <div class="card-info">
+          <span class="tag">Aprendiendo solo</span>
+          <h3>💻 Desarrollo Web Autodidacta</h3>
+          <p>Además de mi técnico, practico por mi cuenta con HTML, CSS, JavaScript y GitHub. Este portafolio es prueba de eso.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE MÍ -->
   <section id="sobre-mi" class="pantalla">
     <button class="btn-volver" onclick="mostrarPantalla('menu')">⬅ Volver al menú</button>
     <h2>Sobre mí</h2>
-    <p>Soy estudiante de desarrollo web. Empecé con HTML y CSS y ahora estoy aprendiendo JavaScript y GitHub.</p>
+    <p>Hola, soy Juan Ruiz. Soy de Girardot, Cundinamarca. Ya terminé Grado 11 y mi Técnico en Programación de Aplicaciones para Dispositivos Móviles.</p>
+    <br>
+    <p>Me gusta crear páginas y apps que se vean bien y que de verdad sirvan. Empecé con HTML y CSS, luego aprendí JavaScript y ahora estoy metiéndole fuerte al inglés en el Colombo porque sé que para ser buen programador hay que entender inglés.</p>
+    <br>
     <p><strong>📍 Ubicación:</strong> Girardot, Cundinamarca, Colombia</p>
-    <p><strong>🎯 Meta:</strong> Convertirme en desarrollador Full-Stack y crear juegos web.</p>
+    <p><strong>🎓 Educación:</strong> Egresado Grado 11 + Técnico en Programación Móvil</p>
+    <p><strong>🇺🇸 Idioma:</strong> Español nativo • Inglés en formación en el Colombo</p>
+    <p><strong>🎯 Meta a corto plazo:</strong> Conseguir mi primera práctica / primer trabajo como desarrollador junior y seguir subiendo proyectos a GitHub.</p>
+    <p><strong>🚀 Meta a largo plazo:</strong> Ser desarrollador Full-Stack, crear mis propias apps y juegos web, y trabajar con clientes de otros países.</p>
     <br>
     <a href="https://github.com/ruizjuand0224-dev" target="_blank" class="btn-secundario">Mi GitHub ↗</a>
     <a href="https://www.instagram.com/j.ruiz224" target="_blank" class="btn-secundario">Instagram</a>
     <a href="https://wa.me/573000000000" target="_blank" class="btn-secundario">WhatsApp</a>
   </section>
 
-  <footer><p>© 2026 Juan Ruiz - Hecho en Girardot, Colombia</p></footer>
+  <footer><p>© 2026 Juan Ruiz - Girardot, Colombia • Técnico en Programación Móvil</p></footer>
 
   <script src="script.js"></script>
 </body>
