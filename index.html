@@ -10,15 +10,18 @@
 
   <header>
     <a href="#" class="logo" onclick="mostrarPantalla('menu'); return false;">JR<span>.</span></a>
-    <button class="btn-nav" onclick="mostrarPantalla('menu')">🏠 Menú</button>
+    <div style="display: flex; gap: 10px;">
+      <button class="btn-nav" onclick="cambiarModo()" id="btn-modo">🌙 Oscuro</button>
+      <button class="btn-nav" onclick="mostrarPantalla('menu')">🏠 Menú</button>
+    </div>
   </header>
 
-  <!-- PANTALLA 1: MENÚ PRINCIPAL - ESTILO JUEGO -->
+  <!-- PANTALLA 1: MENÚ PRINCIPAL -->
   <section id="menu" class="pantalla activa">
     <div class="menu-centro">
       <p class="menu-hola">Hola, soy 👋</p>
       <h1 class="menu-titulo">Juan Ruiz</h1>
-      <img src="mi-foto.jpeg" class="foto-perfil" alt="Juan Ruiz">
+      <img src="https://raw.githubusercontent.com/ruizjuand0224-dev/portafolio/main/mi-foto.jpeg" class="foto-perfil" alt="Juan Ruiz">
       <h2 class="menu-sub">Desarrollador Web <span>en formación</span></h2>
       <p class="menu-desc">Soy de Girardot, Colombia. Elige una opción para empezar.</p>
 
