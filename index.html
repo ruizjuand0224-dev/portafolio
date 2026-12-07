@@ -9,42 +9,35 @@
 <body>
 
   <header>
-    <a href="#" class="logo">JR<span>.</span></a>
-    <nav>
-      <a href="#inicio">Inicio</a>
-      <a href="#proyectos">Mis Proyectos</a>
-      <a href="#habilidades">Habilidades</a>
-      <a href="#sobre-mi">Sobre mí</a>
-      <a href="#contacto" class="btn-nav">Contáctame</a>
-    </nav>
+    <a href="#" class="logo" onclick="mostrarPantalla('menu'); return false;">JR<span>.</span></a>
+    <button class="btn-nav" onclick="mostrarPantalla('menu')">🏠 Menú</button>
   </header>
 
-  <section id="inicio" class="hero">
-    <div class="hero-texto">
-      <p>Hola, soy 👋</p>
-      <h1>Juan Ruiz</h1>
-      <h2>Desarrollador Web <span>en formación</span></h2>
-      <p class="descripcion">Soy de Girardot, Colombia. Me gusta crear webs limpias, funcionales y con estilo.</p>
-      <div class="botones-hero">
-        <a href="#proyectos" class="btn-principal">Mis Proyectos</a>
-        <a href="#habilidades" class="btn-secundario">Habilidades</a>
-        <a href="#sobre-mi" class="btn-secundario">Sobre mí</a>
+  <!-- PANTALLA 1: MENÚ PRINCIPAL - ESTILO JUEGO -->
+  <section id="menu" class="pantalla activa">
+    <div class="menu-centro">
+      <p class="menu-hola">Hola, soy 👋</p>
+      <h1 class="menu-titulo">Juan Ruiz</h1>
+      <h2 class="menu-sub">Desarrollador Web <span>en formación</span></h2>
+      <p class="menu-desc">Soy de Girardot, Colombia. Elige una opción para empezar.</p>
+
+      <div class="menu-botones">
+        <button class="btn-juego" onclick="mostrarPantalla('proyectos')">🎮 Mis Proyectos</button>
+        <button class="btn-juego" onclick="mostrarPantalla('habilidades')">⚡ Habilidades</button>
+        <button class="btn-juego" onclick="mostrarPantalla('sobre-mi')">👤 Sobre mí</button>
       </div>
-    </div>
-    <div class="hero-foto">
-      <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=800&auto=format&fit=crop" alt="Juan Ruiz">
+
       <p class="badge">🟢 Disponible para proyectos</p>
     </div>
   </section>
 
-  <!-- SECCIÓN ARREGLADA -->
-  <section id="proyectos">
+  <!-- PANTALLA 2: PROYECTOS -->
+  <section id="proyectos" class="pantalla">
+    <button class="btn-volver" onclick="mostrarPantalla('menu')">⬅ Volver al menú</button>
     <h2>Mis Proyectos</h2>
     <p class="sub">Estos son mis 3 proyectos reales. Dale click a Ver Demo para probarlos.</p>
 
     <div class="grid-proyectos">
-
-      <!-- PROYECTO 1 - ARREGLADO -->
       <article class="card">
         <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=800&auto=format&fit=crop" alt="Starter Template">
         <div class="card-info">
@@ -56,7 +49,6 @@
         </div>
       </article>
 
-      <!-- PROYECTO 2 - ARREGLADO -->
       <article class="card">
         <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=800&auto=format&fit=crop" alt="Restaurante">
         <div class="card-info">
@@ -68,7 +60,6 @@
         </div>
       </article>
 
-      <!-- PROYECTO 3 - ESTE SI TE FUNCIONABA -->
       <article class="card">
         <img src="https://images.unsplash.com/photo-1587145820266-a5951ee6f620?q=80&w=800&auto=format&fit=crop" alt="Calculadora">
         <div class="card-info">
@@ -79,71 +70,33 @@
           <a href="https://github.com/ruizjuand0224-dev/calculadora-sencilla" target="_blank">Código</a>
         </div>
       </article>
-
     </div>
   </section>
 
-  <!-- NUEVA SECCIÓN HABILIDADES -->
-  <section id="habilidades">
+  <!-- PANTALLA 3: HABILIDADES -->
+  <section id="habilidades" class="pantalla">
+    <button class="btn-volver" onclick="mostrarPantalla('menu')">⬅ Volver al menú</button>
     <h2>Habilidades</h2>
     <p class="sub">Lo que estoy aprendiendo y usando en mis proyectos.</p>
     <div class="grid-proyectos">
-      <article class="card">
-        <div class="card-info">
-          <span class="tag">Lenguaje</span>
-          <h3>HTML</h3>
-          <p>Estructura de páginas web, semántica y formularios.</p>
-        </div>
-      </article>
-      <article class="card">
-        <div class="card-info">
-          <span class="tag">Estilos</span>
-          <h3>CSS</h3>
-          <p>Diseño, colores, responsive y animaciones.</p>
-        </div>
-      </article>
-      <article class="card">
-        <div class="card-info">
-          <span class="tag">Lógica</span>
-          <h3>JavaScript</h3>
-          <p>Interactividad, carrito, filtros y calculadora.</p>
-        </div>
-      </article>
-      <article class="card">
-        <div class="card-info">
-          <span class="tag">Herramienta</span>
-          <h3>GitHub</h3>
-          <p>Publicar proyectos con GitHub Pages y control de versiones.</p>
-        </div>
-      </article>
+      <article class="card"><div class="card-info"><span class="tag">Lenguaje</span><h3>HTML</h3><p>Estructura de páginas web, semántica y formularios.</p></div></article>
+      <article class="card"><div class="card-info"><span class="tag">Estilos</span><h3>CSS</h3><p>Diseño, colores, responsive y animaciones.</p></div></article>
+      <article class="card"><div class="card-info"><span class="tag">Lógica</span><h3>JavaScript</h3><p>Interactividad, carrito, filtros y calculadora.</p></div></article>
+      <article class="card"><div class="card-info"><span class="tag">Herramienta</span><h3>GitHub</h3><p>Publicar proyectos con GitHub Pages.</p></div></article>
     </div>
   </section>
 
-  <section id="sobre-mi">
+  <!-- PANTALLA 4: SOBRE MÍ -->
+  <section id="sobre-mi" class="pantalla">
+    <button class="btn-volver" onclick="mostrarPantalla('menu')">⬅ Volver al menú</button>
     <h2>Sobre mí</h2>
     <p>Soy estudiante de desarrollo web. Empecé con HTML y CSS y ahora estoy aprendiendo JavaScript y GitHub.</p>
     <p><strong>📍 Ubicación:</strong> Girardot, Cundinamarca, Colombia</p>
     <p><strong>🎯 Meta:</strong> Convertirme en desarrollador Full-Stack y crear juegos web.</p>
-    <div class="botones-hero">
-      <a href="https://github.com/ruizjuand0224-dev" target="_blank" class="btn-secundario">Mi GitHub ↗</a>
-    </div>
-  </section>
-
-  <section id="contacto">
-    <h2>¿Trabajamos juntos?</h2>
-    <p>Escríbeme, siempre respondo.</p>
-    <form id="form-contacto">
-      <input type="text" id="nombre-contacto" placeholder="Tu nombre" required>
-      <input type="email" placeholder="Tu correo" required>
-      <textarea placeholder="Tu mensaje..." rows="4" required></textarea>
-      <button type="submit" class="btn-principal">Enviar mensaje</button>
-    </form>
-    <p id="mensaje-enviado"></p>
-    <div class="contacto-links">
-      <a href="https://github.com/ruizjuand0224-dev" target="_blank">GitHub</a>
-      <a href="https://www.instagram.com/j.ruiz224" target="_blank">Instagram</a>
-      <a href="https://wa.me/573000000000" target="_blank">WhatsApp</a>
-    </div>
+    <br>
+    <a href="https://github.com/ruizjuand0224-dev" target="_blank" class="btn-secundario">Mi GitHub ↗</a>
+    <a href="https://www.instagram.com/j.ruiz224" target="_blank" class="btn-secundario">Instagram</a>
+    <a href="https://wa.me/573000000000" target="_blank" class="btn-secundario">WhatsApp</a>
   </section>
 
   <footer>
